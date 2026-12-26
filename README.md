@@ -26,6 +26,9 @@ python stinks gradle stinks
 ## what i'm working on
 [hymenia](https://hymenia.dotun.cc)
 [lichenic](https://github.com/lichenic)
+[murkium](https://github.com/murkhole/murkium)
+[mudcrate](https://github.com/mudcrate)
+[folded](https://github.com/Folded-Blocks)
 
 i do have some side projects but they aren't exactly open source,,,
 
